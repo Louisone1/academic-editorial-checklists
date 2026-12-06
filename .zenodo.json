@@ -1,0 +1,33 @@
+{
+  "title": "Academic Journal Technical Screening & Pre-Press Proofreading Checklist (2026 Edition, EN/ZH)",
+  "upload_type": "publication",
+  "publication_type": "technicalnote",
+  "description": "Open bilingual (English and Chinese) operational checklist for scholarly journal editorial offices and authors, covering Gate A (17-item pre-peer-review technical screening: ethics, OR/95% CI/P statistical consistency, DOI/retraction verification, SI units) and Gate B (20-item pre-press whole-issue PDF galley proofreading). Interactive zero-upload web edition: https://qkclaw.com/en/tools/checklist/.",
+  "creators": [
+    {
+      "name": "QKCLAW Team",
+      "affiliation": "QKCLAW Academic Editorial Research"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "keywords": [
+    "academic publishing",
+    "peer review",
+    "journal editorial workflow",
+    "proofreading checklist",
+    "research integrity",
+    "GB/T 7714-2025"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://qkclaw.com/en/tools/checklist/",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://qkclaw.com/tools/checklist/",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ]
+}

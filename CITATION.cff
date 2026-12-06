@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+title: "Academic Journal Technical Screening & Pre-Press Proofreading Checklist (2026 Edition)"
+message: "If you adapt or distribute this checklist for your journal editorial office or author guidelines, please cite it as below."
+type: dataset
+authors:
+  - name: "QKCLAW Team"
+    website: "https://qkclaw.com"
+repository-code: "https://github.com/Louisone1/academic-editorial-checklists"
+url: "https://qkclaw.com/en/tools/checklist/"
+license: CC-BY-4.0
+version: "2026.1"
+date-released: "2026-12-06"
+keywords:
+  - academic-publishing
+  - peer-review
+  - proofreading-checklist
+  - research-integrity
+  - gbt7714-2025
+  - desk-screening

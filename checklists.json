@@ -1,0 +1,52 @@
+{
+  "edition": "2026.1",
+  "license": "CC-BY-4.0",
+  "maintainer": "QKCLAW Team",
+  "interactive_urls": {
+    "en": "https://qkclaw.com/en/tools/checklist/",
+    "zh": "https://qkclaw.com/tools/checklist/"
+  },
+  "gates": [
+    {
+      "id": "gate_a_desk_screening",
+      "title_en": "Desk Technical Screening (Pre-Peer-Review)",
+      "title_zh": "送外审前技术初审（17 项）",
+      "categories": [
+        {
+          "id": "ethics",
+          "items_count": 5,
+          "standards": [
+            "ICMJE",
+            "CONSORT",
+            "STROBE",
+            "PRISMA",
+            "CARE",
+            "ARRIVE"
+          ]
+        },
+        {
+          "id": "statistics",
+          "items_count": 5,
+          "tool_url": "https://qkclaw.com/en/tools/or-ci-checker/"
+        },
+        {
+          "id": "references",
+          "items_count": 4,
+          "tool_url": "https://qkclaw.com/en/tools/doi-retraction-checker/"
+        },
+        {
+          "id": "figures_units",
+          "items_count": 3,
+          "tool_url": "https://qkclaw.com/en/tools/si-units-checker/"
+        }
+      ]
+    },
+    {
+      "id": "gate_b_prepress_20",
+      "title_en": "Pre-Press Whole-Issue Galley Proofreading (20-Point Check)",
+      "title_zh": "付印前整期清样 PDF 20 项终审核查",
+      "items_count": 20,
+      "guide_url": "https://qkclaw.com/guides/issue-pdf-20checks/"
+    }
+  ]
+}
