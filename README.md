@@ -1,5 +1,7 @@
 # Academic Editorial Checklists (2026 Edition, EN / 中文)
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24890115.svg)](https://doi.org/10.5281/zenodo.24890115) [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
+
 Open, CC-BY 4.0 operational checklists for **scholarly journal editors, peer reviewers, and manuscript authors**.
 
 - **English Checklist:** [CHECKLIST-2026-EN.md](CHECKLIST-2026-EN.md)
@@ -19,3 +21,9 @@ Open, CC-BY 4.0 operational checklists for **scholarly journal editors, peer rev
 ## License
 
 Licensed under [CC-BY 4.0](LICENSE). Maintained by the **QKCLAW Team**.
+
+## Citation
+
+If you adapt or link this checklist in journal author guidelines or editorial workflows, please cite:
+
+> QKCLAW Team (2026). *Academic Journal Technical Screening & Pre-Press Proofreading Checklist (2026 Edition, EN/ZH)* (Version 2026.1). Zenodo. https://doi.org/10.5281/zenodo.24890115 (Concept DOI for all versions: https://doi.org/10.5281/zenodo.24890114)
