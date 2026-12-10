@@ -17,6 +17,9 @@ Open, CC-BY 4.0 operational checklists for **scholarly journal editors, peer rev
 | **GB/T 7714—2025 & DOI Checker** | Format lint + live Crossref 404 / retraction audit | [qkclaw.com/tools/ref-quickcheck/](https://qkclaw.com/tools/ref-quickcheck/) | [gbt7714-2025-check](https://github.com/Louisone1/gbt7714-2025-check) |
 | **In-Text Citation Matcher** | Bidirectional text-citation ↔ reference parity | [qkclaw.com/en/tools/citation-matcher/](https://qkclaw.com/en/tools/citation-matcher/) | — |
 | **SI Units & Notation Checker** | BIPM SI / GB 3100–3102 unit & typography check | [qkclaw.com/en/tools/si-units-checker/](https://qkclaw.com/en/tools/si-units-checker/) | — |
+| **Free Editorial Tools Hub (ZH / EN)** | All 5 zero-upload browser tools in one place | [qkclaw.com/tools/](https://qkclaw.com/tools/) · [qkclaw.com/en/tools/](https://qkclaw.com/en/tools/) | — |
+| **Editorial Standards & Guides Hub (ZH)** | GB/Z 290—2026, GB/T 7714—2025, medical & STEM guides | [qkclaw.com/guides/](https://qkclaw.com/guides/) | — |
+| **Journal Copyediting Tools Compared** | Objective comparison of 5 editorial tool categories | [中文五类工具横评](https://qkclaw.com/blog/academic-journal-copyediting-tools-comparison/) · [English Comparison](https://qkclaw.com/en/compare/journal-copyediting-tools/) | — |
 
 ## About QKCLAW（关于 QKCLAW 科技期刊智能审校系统）
 
